@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Danny Young Music</title>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Source+Serif+4:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#101816;--panel:#1a2623;--ink:#efe9da;--amber:#e8a33d;--paper:#f1ead6;--dark:#1d2a22;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.6 'Source Serif 4',Georgia,serif}
+a{color:var(--amber)}img{max-width:100%;display:block;border-radius:10px}
+h1,h2,.logo{font-family:Oswald,Impact,sans-serif;text-transform:uppercase;font-weight:700;line-height:1.2;color:var(--amber)}
+h2{font-size:clamp(1.8rem,5vw,3rem);margin:0 0 16px;text-align:center}
+h2::after{content:"";display:block;width:72px;height:4px;background:var(--amber);margin:10px auto 0}
+header{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;background:var(--bg);border-bottom:2px solid var(--amber);padding:10px max(20px,calc(50% - 550px))}
+.logo{display:flex;align-items:center;gap:10px;font-size:1.3rem;text-decoration:none}
+nav{display:flex;flex-wrap:wrap}nav a{color:var(--ink);margin-right:16px;text-decoration:none}
+nav a[aria-current]{border-bottom:2px solid var(--amber)}nav a:hover{color:var(--amber)}
+section{display:none}section.on{display:block}
+.wrap{max-width:960px;margin:auto;padding:56px 20px}.band{background:var(--panel)}.center{text-align:center}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:28px;align-items:center}
+.pics{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-bottom:24px}
+figure{margin:0}figure img,figure svg{display:block;width:100%;height:300px;object-fit:cover;border-radius:10px}figcaption{font-size:.85rem}
+.hero{position:relative;height:88vh;min-height:600px;overflow:hidden}
+.hero>img{width:100%;height:100%;object-fit:cover;object-position:50% 20%;border-radius:0}
+.hero div{position:absolute;inset:auto 0 0;text-align:center;padding:120px 20px 32px;background:linear-gradient(transparent,#101816 70%)}
+.hero h1{font-size:clamp(4.5rem,19vw,12rem);line-height:.95;margin:0 0 12px}
+.ticker{overflow:hidden;white-space:nowrap;background:var(--amber);color:var(--dark);font:700 1.6rem Oswald,Impact,sans-serif;padding:8px 0}
+.ticker span{display:inline-block;animation:run 24s linear infinite}
+@keyframes run{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.ticker span{animation:none}}
+.btn,button{display:inline-block;background:var(--amber);color:var(--dark);border:0;border-radius:30px;padding:12px 26px;font:600 1rem 'Source Serif 4',Georgia,serif;text-decoration:none;cursor:pointer}
+.box{background:var(--panel);border-top:3px solid var(--amber);border-radius:10px;padding:20px;margin-bottom:12px}
+.band .box{background:var(--bg)}
+.sheet{background:var(--paper);color:var(--dark);border-radius:10px;padding:20px 24px;border-left:8px solid var(--amber);margin-bottom:28px}
+.sheet h3{margin:0}.sheet ol{list-style:none;padding:0}.sheet li{border-bottom:1px solid #b9b39c;padding:6px 0}
+input,textarea{width:100%;font:inherit;padding:10px;margin-bottom:10px;background:var(--panel);color:var(--ink);border:1px solid var(--amber);border-radius:6px}
+footer{text-align:center;border-top:2px solid var(--amber);padding:36px 20px;font-size:.9rem}
+</style>
+</head>
+<body>
+<header>
+<a class="logo" href="#home"><span data-logo="44"></span>Danny Young</a>
+<nav><a href="#home">Home</a><a href="#lyrics">Lyrics</a><a href="#music">Music</a><a href="#bio">Bio</a><a href="#gallery">Gallery</a><a href="#buy">Buy a song</a><a href="#contact">Contact</a></nav>
+</header>
+<main>
+
+<section id="home">
+<div class="hero"><img src="images/photo1.jpg" alt="Danny Young outdoors"><div><span data-logo="110"></span><h1>Danny<br>Young</h1><p>LAYIN’ LOW AT THE BAYOU !!</p><a class="btn" href="#lyrics">Read the lyrics</a></div></div>
+<div class="ticker" aria-hidden="true"><span id="tick"></span></div>
+<div class="wrap two"><div><h2>Writing again</h2><p>Danny Young is beginning to write again, and this is where his songs live. Read a sample of each lyric, find the one that speaks to you, and contact him directly about the rest.</p><p>Whether you’re a singer looking for your next song, a band after original material, or a listener who likes to hear where a song starts, you’re welcome here.</p><a class="btn" href="#bio">Meet Danny</a></div><img src="images/photo2.jpg" alt="Danny with a Harley-Davidson motorcycle"></div>
+<div class="band"><div class="wrap"><h2>From the song book</h2><p class="center">A short look at what Danny is writing.</p><div class="pics" id="samples"></div><p class="center"><a href="#lyrics">See all songs</a></p></div></div>
+<div class="wrap"><h2>How to get a song</h2><div class="pics"><div class="box"><h3>1. Read the sample</h3><p>Five to ten lines of each song are open to everyone.</p></div><div class="box"><h3>2. Contact Danny</h3><p>Call or send a message naming the song and how you’d like to use it.</p></div><div class="box"><h3>3. Agree in writing</h3><p>Danny keeps his rights until a sale is agreed and the rights are transferred to you.</p></div></div></div>
+<div class="band"><div class="wrap two"><img src="images/photo3.jpg" alt="Acoustic guitar on a stand"><div><h2>The instruments</h2><p>An acoustic guitar and a sunburst electric mandolin are part of the picture. [Danny’s words on how he writes and what he plays.]</p></div><img src="images/photo4.jpg" alt="Sunburst electric mandolin"></div></div>
+<div class="wrap center"><h2>Videos</h2><div class="box">Danny’s videos will play here.</div></div>
+<div class="band"><div class="wrap center"><h2>Stay in touch</h2><p>Hear about new songs as Danny writes them.</p><form><input type="email" placeholder="Your email" required><button>Join the list</button><p role="status"></p></form></div></div>
+<div class="wrap center"><h2>Heard a line you like?</h2><a class="btn" href="#contact">Contact Danny</a></div>
+</section>
+
+<section id="lyrics"><div class="wrap"><h2>Lyrics</h2><p class="center">Read a preview, learn the story, then ask Danny for the rest.</p><div id="songs"></div></div></section>
+
+<section id="music"><div class="wrap"><h2>Music and videos</h2><div class="pics"><div class="box"><h3>New tracks</h3><p>Finished recordings will play here.</p></div><div class="box"><h3>Demos</h3><p>Rough takes and works in progress will play here.</p></div><div class="box"><h3>Videos</h3><p>Performances and writing sessions will appear here.</p></div></div></div></section>
+
+<section id="bio"><div class="wrap"><h2>About Danny</h2><p>LAYIN’ LOW AT THE BAYOU !!</p><p>Danny Young is a digital creator who is beginning to write music again.</p>
+<div class="pics"><div class="box"><h3>Roots</h3><p>[Where Danny grew up and the music he heard there.]</p></div><div class="box"><h3>First songs</h3><p>[When he started writing and what about.]</p></div><div class="box"><h3>Writing again</h3><p>Danny is beginning to write again. [What brought him back.]</p></div><div class="box"><h3>What’s next</h3><p>[The songs and plans he is working toward.]</p></div></div>
+<h2>In pictures</h2>
+<div class="pics"><figure><img src="images/photo2.jpg" alt="Outside a motorcycle dealership"></figure><figure><img src="images/photo5.jpg" alt="Two men posing together indoors" style="object-position:50% 15%"></figure><figure><img src="images/photo3.jpg" alt="Acoustic guitar"></figure><figure><img src="images/photo4.jpg" alt="Electric mandolin"></figure></div>
+<div class="pics" data-art="0,1,2"></div><p class="center"><a class="btn" href="#gallery">Open the gallery</a></p></div></section>
+
+<section id="gallery"><div class="wrap"><h2>Gallery</h2><div class="pics">
+<figure><img src="images/photo6.jpg" alt="Guitar headstock"><figcaption>Guitar headstock</figcaption></figure>
+<figure><img src="images/photo7.jpg" alt="Guitar body"><figcaption>Guitar body</figcaption></figure>
+<figure><img src="images/photo8.jpg" alt="Mandolin headstock"><figcaption>Mandolin headstock</figcaption></figure>
+<figure><img src="images/photo9.jpg" alt="Mandolin body"><figcaption>Mandolin body</figcaption></figure>
+<figure><img src="images/photo10.jpg" alt="The motorcycle"><figcaption>The motorcycle</figcaption></figure>
+</div><div class="pics" data-art="0,1,2,3"></div></div></section>
+
+<section id="buy"><div class="wrap"><h2>Buying a song</h2><div class="box"><h3>Can I read the whole lyric first?</h3><p>Contact Danny and tell him which song you’re interested in.</p></div><div class="box"><h3>Who owns the song?</h3><p>Danny does, until he sells it and transfers the rights in writing.</p></div><div class="box"><h3>What does a song cost?</h3><p>[Danny’s pricing, or agreed case by case.]</p></div><p class="center"><a class="btn" href="#contact">Contact Danny</a></p></div></section>
+
+<section id="contact"><div class="wrap"><h2>Contact Danny</h2><div class="two"><div><p>For full lyrics, song purchases, bookings and collaborations.</p><p>Phone: <a href="tel:+15737575408">573-757-5408</a><br>Central Time</p></div><form><input placeholder="Your name" required><input type="email" placeholder="Your email" required><textarea rows="4" placeholder="Which song are you asking about?" required></textarea><button>Send message</button><p role="status"></p></form></div>
+<h2>Join the mailing list</h2><form><input type="email" placeholder="Your email" required><button>Join the list</button><p role="status"></p></form></div></section>
+</main>
+<footer><span data-logo="72"></span><br>© Danny Young. All lyrics and music belong to Danny Young. Rights pass to a buyer only when a song is sold and transferred.</footer>
+
+<script>
+const $=q=>document.querySelectorAll(q);
+const logo=w=>`<svg width="${w}" viewBox="0 0 120 130" role="img" aria-label="Danny Young logo"><path d="M60 126C30 96 6 66 6 38C6 12 34 4 60 4S114 12 114 38C114 66 90 96 60 126Z" fill="#e8a33d"/><circle cx="60" cy="32" r="14" fill="#f1ead6"/><text x="60" y="73" text-anchor="middle" font-family="Oswald,Impact,sans-serif" font-weight="700" font-size="40" fill="#101816">DY</text><path d="M32 84q7-6 14 0t14 0t14 0t14 0M42 96q6-5 12 0t12 0t12 0" fill="none" stroke="#101816" stroke-width="3"/></svg>`;
+$('[data-logo]').forEach(e=>e.innerHTML=logo(e.dataset.logo));
+document.getElementById('tick').textContent='LAYIN’ LOW AT THE BAYOU !!\u00a0\u00a0\u00a0'.repeat(8);
+
+const lines=n=>Array.from({length:n},(_,i)=>`<li>[Public lyric line ${i+1}]</li>`).join('');
+const ask='<p><em>The rest of this song is private.</em></p><a class="btn" href="#contact">Ask Danny for the full lyrics</a>';
+document.getElementById('samples').innerHTML=[1,2,3].map(n=>`<article class="sheet"><h3>Song title ${n}</h3><ol>${lines(5)}</ol>${ask}</article>`).join('');
+document.getElementById('songs').innerHTML=['Bayou nights','Open road','Love and loss','Faith and hope','Home','Good times'].map((m,i)=>`<article class="sheet two"><div><p>${m}</p><h3>Song title ${i+1}</h3><p><b>Style:</b> [Country, blues or other]<br><b>Written:</b> [Month and year]<br><b>Status:</b> [Available or sold]</p><h4>Story behind the song</h4><p>[Two or three sentences from Danny on what inspired it.]</p></div><div><h4>Preview</h4><ol>${lines(6)}</ol>${ask}</div></article>`).join('');
+
+const tree='<path d="M55 232L68 100L74 60L82 100L98 232ZM30 115Q75 60 125 112Q80 95 30 115ZM40 150Q75 115 115 148Q78 135 40 150Z" fill="#0b1513"/>';
+const porch='<path d="M110 230V170L170 130L230 170V230Z" fill="#0b1513"/><rect x="155" y="185" width="28" height="30" fill="#e8a33d"/>';
+const boat='<path d="M80 225Q150 260 220 225ZM150 225V150L195 215Z" fill="#e8a33d"/>';
+const scenes=[['Cypress under the moon',tree],['Porch light on the water',porch],['Evening on the bayou',boat],['Bayou crossing',tree+boat]];
+$('[data-art]').forEach(e=>e.innerHTML=e.dataset.art.split(',').map(i=>`<figure><svg viewBox="0 0 300 340"><rect width="300" height="340" fill="#1d3a36"/><circle cx="215" cy="80" r="38" fill="#f1ead6"/><path d="M0 230H300V340H0Z" fill="#0b1513"/>${scenes[i][1]}<path d="M20 255h90M150 280h110M60 310h80" stroke="#e8a33d" stroke-width="3"/></svg><figcaption>${scenes[i][0]} (illustration)</figcaption></figure>`).join(''));
+
+function route(){
+let id=location.hash.slice(1);
+if(!['home','lyrics','music','bio','gallery','buy','contact'].includes(id))id='home';
+$('section').forEach(s=>s.classList.toggle('on',s.id===id));
+$('nav a').forEach(a=>a.hash==='#'+id?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+scrollTo(0,0);
+}
+addEventListener('hashchange',route);route();
+$('form').forEach(f=>f.onsubmit=e=>{e.preventDefault();f.querySelector('[role=status]').textContent='This form is not connected yet. Please call 573-757-5408.'});
+</script>
+</body>
+</html>
